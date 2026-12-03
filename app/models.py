@@ -9,7 +9,7 @@ from app.db import Base
 class Problem(Base):
     __tablename__ = "problems"
     id:Mapped[int] = mapped_column(primary_key=True)
-    platfrom:Mapped[str] = mapped_column(String(50))
+    platform: Mapped[str] = mapped_column(String(50))
     title:Mapped[str]=mapped_column(String(200))
     topic:Mapped[str]=mapped_column(String(50))
     difficulty:Mapped[str]=mapped_column(String(20))

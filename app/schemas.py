@@ -36,7 +36,7 @@ class ProblemCreate(BaseModel):
     difficulty:Difficulty
 
     status: Status = Status.solved
-    minutes_taken:Optional[int]=Filed(
+    minutes_taken:Optional[int]=Field(
         default=None,ge=0
     )
     solved_on:Optional[date]=None
